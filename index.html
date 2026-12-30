@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Visor de Holguras Dx Grupo Saesa</title>
+  <title>Red A484 El_Cabrito \u2013 SAESA</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
   <style>
@@ -166,22 +166,9 @@ function cargColor(pct) {
 const startZoom = 13;
 const map = L.map('map').setView([LAT_C, LON_C], startZoom);
 
-const gmRoad = L.tileLayer('https://mt{s}.google.com/vt/lyrs=m&x={x}&y={y}&z={z}', {
-  maxZoom: 20, subdomains: '0123', attribution: '\u00a9 Google Maps'
-}).addTo(map);
-
-const gmSat = L.tileLayer('https://mt{s}.google.com/vt/lyrs=s&x={x}&y={y}&z={z}', {
-  maxZoom: 20, subdomains: '0123', attribution: '\u00a9 Google Maps'
-});
-
-const gmHybrid = L.tileLayer('https://mt{s}.google.com/vt/lyrs=y&x={x}&y={y}&z={z}', {
-  maxZoom: 20, subdomains: '0123', attribution: '\u00a9 Google Maps'
-});
-
-L.control.layers({
-  'Google Calles': gmRoad,
-  'Google Sat\u00e9lite': gmSat,
-  'Google H\u00edbrido': gmHybrid
+const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
 }).addTo(map);
 document.getElementById('resetBtn').onclick = () => map.setView([LAT_C, LON_C], startZoom);
 
