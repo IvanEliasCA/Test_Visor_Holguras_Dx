@@ -1,12 +1,90 @@
 {
   "redes": [
     {
+      "id": "A103_Carampangue_Arauco",
+      "nombre": "A103 Carampangue Arauco",
+      "centro": {
+        "lat": -37.270274,
+        "lon": -73.438748
+      },
+      "alimentadores": [
+        {
+          "id": "A103",
+          "nombre": "A103",
+          "padre": null
+        },
+        {
+          "id": "WISE_FAM3778",
+          "nombre": "WISE_FAM3778",
+          "padre": "A103"
+        },
+        {
+          "id": "WISE_FBA8433",
+          "nombre": "WISE_FBA8433",
+          "padre": "A103"
+        },
+        {
+          "id": "WISE_FJ9853",
+          "nombre": "WISE_FJ9853",
+          "padre": "A103"
+        },
+        {
+          "id": "WISE_FZ1845",
+          "nombre": "WISE_FZ1845",
+          "padre": "A103"
+        }
+      ],
+      "n_fuentes": 3,
+      "n_nodos": 5952,
+      "n_lineas": 5117,
+      "tiene_holgura": false,
+      "n_nodos_analizados": 0
+    },
+    {
+      "id": "A126_Cabrero_Ciudad",
+      "nombre": "A126 Cabrero Ciudad",
+      "centro": {
+        "lat": -37.031376,
+        "lon": -72.396648
+      },
+      "alimentadores": [
+        {
+          "id": "A126",
+          "nombre": "A126",
+          "padre": null
+        },
+        {
+          "id": "WISE_FAB0586",
+          "nombre": "WISE_FAB0586",
+          "padre": null
+        }
+      ],
+      "n_fuentes": 3,
+      "n_nodos": 978,
+      "n_lineas": 781,
+      "tiene_holgura": true,
+      "n_nodos_analizados": 531
+    },
+    {
       "id": "A484_El_Cabrito",
       "nombre": "A484 El_Cabrito",
       "centro": {
         "lat": -40.886833,
         "lon": -72.388277
       },
+      "alimentadores": [
+        {
+          "id": "A484",
+          "nombre": "A484",
+          "padre": null
+        },
+        {
+          "id": "WISE_SA8294",
+          "nombre": "WISE_SA8294",
+          "padre": null
+        }
+      ],
+      "n_fuentes": 1,
       "n_nodos": 1535,
       "n_lineas": 1255,
       "tiene_holgura": true,
