@@ -1,0 +1,16 @@
+{
+  "redes": [
+    {
+      "id": "A484_El_Cabrito",
+      "nombre": "A484 El_Cabrito",
+      "centro": {
+        "lat": -40.886833,
+        "lon": -72.388277
+      },
+      "n_nodos": 1535,
+      "n_lineas": 1255,
+      "tiene_holgura": true,
+      "n_nodos_analizados": 62
+    }
+  ]
+}
